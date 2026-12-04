@@ -10,11 +10,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Rust         15 hrs 2 mins         █████████▓░░░░░░░░░░░░░░░   39.00 %
-Other        14 hrs 20 mins        █████████▒░░░░░░░░░░░░░░░   37.18 %
-Python       2 hrs 52 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 %
-TypeScript   1 hr 20 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 %
-JavaScript   1 hr 2 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.70 %
+Other         16 hrs 7 mins         ████████▓░░░░░░░░░░░░░░░░   35.15 %
+Rust          13 hrs 42 mins        ███████▒░░░░░░░░░░░░░░░░░   29.87 %
+TypeScript    5 hrs 24 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.79 %
+JavaScript    3 hrs 20 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
+Python        2 hrs 52 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.27 %
 ```
 
 <!--END_SECTION:waka-->
